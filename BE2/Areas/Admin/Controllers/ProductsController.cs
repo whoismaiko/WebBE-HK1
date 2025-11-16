@@ -29,7 +29,7 @@ namespace BE2.Areas.Admin.Controllers
             {
                 products = products.Where(p =>
                 p.ProductName.Contains(searchTerm) ||
-                p.ProductDecription.Contains(searchTerm) ||
+                p.ProductDescription.Contains(searchTerm) ||
                 p.Category.CategoryName.Contains(searchTerm));
             }
             if (minPrice.HasValue)
@@ -93,7 +93,7 @@ namespace BE2.Areas.Admin.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "ProductID,CategoryID,ProductName,ProductDecription,ProductPrice,ProductImage")] Product product)
+        public ActionResult Create([Bind(Include = "ProductID,CategoryID,ProductName,ProductDescription,ProductPrice,ProductImage")] Product product)
         {
             if (ModelState.IsValid)
             {
@@ -127,7 +127,7 @@ namespace BE2.Areas.Admin.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Edit([Bind(Include = "ProductID,CategoryID,ProductName,ProductDecription,ProductPrice,ProductImage")] Product product)
+        public ActionResult Edit([Bind(Include = "ProductID,CategoryID,ProductName,ProductDescription,ProductPrice,ProductImage")] Product product)
         {
             if (ModelState.IsValid)
             {

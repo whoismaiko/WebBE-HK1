@@ -1,3 +1,5 @@
+Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.AssemblyReference.cache
+Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.CoreCompileInputs.cache
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.dll.config
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.dll
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.pdb
@@ -56,6 +58,8 @@ Z:\Projects\WebBE-HK1\BE2\bin\EntityFramework.SqlServer.dll
 Z:\Projects\WebBE-HK1\BE2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
 Z:\Projects\WebBE-HK1\BE2\bin\Microsoft.Web.Infrastructure.dll
 Z:\Projects\WebBE-HK1\BE2\bin\Newtonsoft.Json.dll
+Z:\Projects\WebBE-HK1\BE2\bin\PagedList.dll
+Z:\Projects\WebBE-HK1\BE2\bin\PagedList.Mvc.dll
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Helpers.dll
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Mvc.dll
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Optimization.dll
@@ -66,6 +70,8 @@ Z:\Projects\WebBE-HK1\BE2\bin\System.Web.WebPages.Razor.dll
 Z:\Projects\WebBE-HK1\BE2\bin\WebGrease.dll
 Z:\Projects\WebBE-HK1\BE2\bin\EntityFramework.xml
 Z:\Projects\WebBE-HK1\BE2\bin\EntityFramework.SqlServer.xml
+Z:\Projects\WebBE-HK1\BE2\bin\PagedList.xml
+Z:\Projects\WebBE-HK1\BE2\bin\PagedList.Mvc.xml
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Helpers.xml
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Mvc.xml
 Z:\Projects\WebBE-HK1\BE2\bin\System.Web.Optimization.xml
@@ -76,12 +82,6 @@ Z:\Projects\WebBE-HK1\BE2\bin\System.Web.WebPages.Razor.xml
 Z:\Projects\WebBE-HK1\BE2\bin\Newtonsoft.Json.xml
 Z:\Projects\WebBE-HK1\BE2\bin\Antlr3.Runtime.pdb
 Z:\Projects\WebBE-HK1\BE2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
-Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.AssemblyReference.cache
-Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.CoreCompileInputs.cache
 Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.Up2Date
 Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.dll
 Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.pdb
-Z:\Projects\WebBE-HK1\BE2\bin\PagedList.dll
-Z:\Projects\WebBE-HK1\BE2\bin\PagedList.Mvc.dll
-Z:\Projects\WebBE-HK1\BE2\bin\PagedList.xml
-Z:\Projects\WebBE-HK1\BE2\bin\PagedList.Mvc.xml

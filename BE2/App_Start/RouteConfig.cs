@@ -16,7 +16,9 @@ namespace BE2
             routes.MapRoute(
                 name: "Default",
                 url: "{controller}/{action}/{id}",
-                defaults: new { controller = "Home", action = "Index", id = UrlParameter.Optional }
+                defaults: new { controller = "Home", action = "Index", id = UrlParameter.Optional },
+                // Chỉ định NAMESPACE ƯU TIÊN cho các Controller mặc định
+                namespaces: new[] { "BE2.Controllers" } // <-- THAY ĐỔI TẠI ĐÂY
             );
         }
     }
