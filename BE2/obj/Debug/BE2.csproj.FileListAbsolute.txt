@@ -1,5 +1,4 @@
-Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.AssemblyReference.cache
-Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.CoreCompileInputs.cache
+Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.dll
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.dll.config
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.dll
 Z:\Projects\WebBE-HK1\BE2\bin\BE2.pdb
@@ -82,6 +81,7 @@ Z:\Projects\WebBE-HK1\BE2\bin\System.Web.WebPages.Razor.xml
 Z:\Projects\WebBE-HK1\BE2\bin\Newtonsoft.Json.xml
 Z:\Projects\WebBE-HK1\BE2\bin\Antlr3.Runtime.pdb
 Z:\Projects\WebBE-HK1\BE2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.AssemblyReference.cache
+Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.CoreCompileInputs.cache
 Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.csproj.Up2Date
-Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.dll
 Z:\Projects\WebBE-HK1\BE2\obj\Debug\BE2.pdb

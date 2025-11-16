@@ -210,11 +210,22 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\myStyle\CustomerHome.css" />
     <Content Include="Content\PagedList.css" />
     <Content Include="Content\SanPham.css" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
+    <Content Include="MyStore.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>MyStore.edmx</DependentUpon>
+      <LastGenOutput>MyStore.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="MyStore.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>MyStore.edmx</DependentUpon>
+      <LastGenOutput>MyStore.cs</LastGenOutput>
+    </Content>
     <Content Include="MyStore.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <DependentUpon>MyStore.edmx</DependentUpon>
