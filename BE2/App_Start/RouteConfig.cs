@@ -17,8 +17,8 @@ namespace BE2
                 name: "Default",
                 url: "{controller}/{action}/{id}",
                 defaults: new { controller = "Home", action = "Index", id = UrlParameter.Optional },
-                namespaces: new[] { "BE2.Controllers" }
-
+                // Chỉ định NAMESPACE ƯU TIÊN cho các Controller mặc định
+                namespaces: new[] { "BE2.Controllers" } // <-- THAY ĐỔI TẠI ĐÂY
             );
         }
     }

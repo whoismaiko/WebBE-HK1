@@ -1,55 +1,38 @@
-﻿@{
+﻿﻿@model BE2.Models.ViewModel.HomeProductVM
+@{
     ViewBag.Title = "Customer Home Page";
-    <link rel="stylesheet" type="text/css" href="~/Content/myStyle/CustomerHome.css"
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="~/Content/SanPham.css" />
 }
 
-<header>
-    <div class="top-bar">
-        <div class="container">
-            <div class="logo">
-                <span class="amazon-logo">Shopee</span>
-            </div>
-            <div class="search-bar">
-                <select class="category-select">
-                    <option>All</option>
-                    <option>Books</option>
-                    <option>Electronics</option>
-                    <option>Home</option>
-                </select>
-                <input type="text" placeholder="Search Amazon">
-                <button class="search-btn"><i class="fas fa-search"></i></button>
-            </div>
-            <div class="nav-right">
-                <div class="language">
-                    <i class="fas fa-globe"></i> EN
-                </div>
-                <div class="account">
-                    <span>Hello, Sign in</span>
-                    <strong>Account & Lists</strong>
-                </div>
-                <div class="orders">
-                    <span>Returns</span>
-                    <strong>& Orders</strong>
-                </div>
-                <div class="cart">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span>Cart</span>
-                </div>
-            </div>
-        </div>
+
+@*Phần banner*@
+<section class="container-fluid banner">
+    <div class="banner-contain">
+        <h2>Chào mừng khách hàng</h2>
+        <p>Mua sắp trực tuyến với nhiều ưu đãi hấp dẫn</p>
+        <a href="#" class="btnBanner">Bắt đầu mua sắm</a>
     </div>
-    <nav class="main-nav">
-        <div class="container">
-            <ul>
-                <li><i class="fas fa-bars"></i> All</li>
-                <li>Today's Deals</li>
-                <li>Prime Video</li>
-                <li>Registry</li>
-                <li>Gift Cards</li>
-                <li>Customer Service</li>
-                <li>Sell</li>
-            </ul>
+</section>
+
+@*phần tìm kiếm sản phẩm*@
+<section class="container-fluid searchProd">
+    <h2>Tìm kiếm sản phẩm</h2>
+    @using (Html.BeginForm("Index", "Home", FormMethod.Get))
+    {
+        <div class="form-group search-container">
+            @Html.TextBoxFor(m => m.SearchTerm, new
+            {
+                @class = "search-input",
+                placeholder = "Nhập tên, mô tả sản phẩm..."
+            })
+            <button type="submit" class="search-button">Tìm kiếm</button>
         </div>
-    </nav>
-</header>
+    }
+</section>
+<hr />
+
+@*Sản phẩm nổi bật*@
+@Html.Partial("PVFeatureProduct", Model)
+
+@*Sản phẩm mới*@
+@Html.Partial("PVNewProduct", Model)

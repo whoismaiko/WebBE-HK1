@@ -3,48 +3,220 @@
   "WorkspaceRootPath": "Z:\\Projects\\WebBE-HK1\\BE2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|z:\\projects\\webbe-hk1\\be2\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|z:\\projects\\webbe-hk1\\be2\\models\\viewmodel\\productsearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:models\\viewmodel\\productsearchvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Account\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|z:\\projects\\webbe-hk1\\be2\\areas\\admin\\views\\products\\pvprodinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\pvprodinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\Checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Order\\Checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|z:\\projects\\webbe-hk1\\be2\\areas\\admin\\views\\products\\pvlistproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\pvlistproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\MyStore.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:MyStore.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVNewProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\PVNewProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\categories\\pvcreateeditcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\categories\\pvcreateeditcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|z:\\projects\\webbe-hk1\\be2\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\MyOrder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\MyOrder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVFeatureProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\PVFeatureProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Account\\Register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\OrderDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:OrderDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:App_Start\\RouteConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\Contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Cart\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Cart\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Categories\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVRelatedProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\_PVRelatedProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Categories\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\OrderHistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Order\\OrderHistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\RegisterVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\RegisterVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\Cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\Cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\CartItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\CartController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Controllers\\CartController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\AdminAreaRegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\AdminAreaRegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Categories\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVListProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\PVListProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Categories\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Views\\Products\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Areas\\Admin\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVTopProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\_PVTopProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\ProductDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\ProductDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVSimilarProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\_PVSimilarProduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CheckoutVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\CheckoutVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductDetailsVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\ProductDetailsVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductSearchVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\ProductSearchVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\HomeProductVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\HomeProductVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\CartService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\About.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Views\\Home\\About.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\LoginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F5CD9A-DAC7-4804-A4F8-6EBD97C172BC}|BE2.csproj|solutionrelative:Models\\ViewModel\\LoginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +226,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 151,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,29 +234,38 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Index.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Index.cshtml",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADEAAAApAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T11:22:39.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T16:20:32.594Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductSearchVM.cs",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductSearchVM.cs",
-              "RelativeDocumentMoniker": "Models\\ViewModel\\ProductSearchVM.cs",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductSearchVM.cs",
-              "RelativeToolTip": "Models\\ViewModel\\ProductSearchVM.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T16:55:45.836Z",
-              "EditorCaption": ""
+              "DocumentIndex": 2,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Checkout.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Order\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:06:35.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyStore.edmx [Diagram1]",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\MyStore.edmx",
+              "RelativeDocumentMoniker": "MyStore.edmx",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\MyStore.edmx [Diagram1]",
+              "RelativeToolTip": "MyStore.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-16T22:11:34.328Z"
             },
             {
               "$type": "Document",
@@ -94,117 +275,611 @@
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductsController.cs",
               "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\ProductsController.cs",
               "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAgwD4AAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T11:22:30.596Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PVCreateEditCategory.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T08:32:07.611Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Details.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Details.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Details.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T11:36:31.056Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T11:54:52.478Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T08:26:03.908Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T08:25:54.282Z"
-            }
-          ]
-        },
-        {
-          "DockedHeight": 249,
-          "SelectedChildIndex": 1,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PVListProduct.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
-              "ViewState": "AgIAACsAAAAAAAAAAAAAAD4AAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T17:12:39.83Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PVProdInfo.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T16:32:09.242Z",
+              "WhenOpened": "2025-11-16T15:52:53.412Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Create.cshtml",
-              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwDEAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-09T11:43:03.029Z",
+              "WhenOpened": "2025-11-16T16:03:09.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PVNewProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVNewProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\PVNewProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVNewProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\PVNewProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:06:11.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Order.cs",
+              "RelativeDocumentMoniker": "Order.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Order.cs",
+              "RelativeToolTip": "Order.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:11:57.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:54.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyOrder.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\MyOrder.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\MyOrder.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\MyOrder.cshtml",
+              "RelativeToolTip": "Views\\Home\\MyOrder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:55.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PVFeatureProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVFeatureProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\PVFeatureProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\PVFeatureProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\PVFeatureProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:06:05.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:03:27.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAIAwwF4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:58:08.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "OrderDetail.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\OrderDetail.cs",
+              "RelativeToolTip": "OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:11:59.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:21:39.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:53.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T22:17:23.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T15:47:26.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:01.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:15:50.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Web.config",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-16T22:10:03.548Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:12:01.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_PVRelatedProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVRelatedProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_PVRelatedProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVRelatedProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\_PVRelatedProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:32.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:01.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderHistory.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\OrderHistory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\OrderHistory.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Order\\OrderHistory.cshtml",
+              "RelativeToolTip": "Views\\Order\\OrderHistory.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:06:42.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PVCreateEditProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVCreateEditProduct.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAASwCYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:14.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:17.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\RegisterVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\RegisterVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:02:35.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\Cart.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\Cart.cs",
+              "RelativeToolTip": "Models\\ViewModel\\Cart.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:59:06.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\CartItem.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartItem.cs",
+              "RelativeToolTip": "Models\\ViewModel\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:59:41.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAhwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:56:39.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAewBUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:57:27.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:56:02.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:16:25.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PVProdInfo.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVProdInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:16.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:05.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:03.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PVCreateEditCategory.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\PVCreateEditCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:02.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:16:00.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T15:47:24.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PVListProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\PVListProduct.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T15:47:55.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:15:59.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T15:47:25.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:15:51.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_PVTopProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVTopProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_PVTopProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVTopProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\_PVTopProduct.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAASwCIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:48.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ProductDetails.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeToolTip": "Views\\Home\\ProductDetails.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAASwBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:58.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_PVSimilarProduct.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVSimilarProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_PVSimilarProduct.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\_PVSimilarProduct.cshtml",
+              "RelativeToolTip": "Views\\Home\\_PVSimilarProduct.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:40.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\CheckoutVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CheckoutVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\CheckoutVM.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:00:43.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProductDetailsVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductDetailsVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\ProductDetailsVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductDetailsVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\ProductDetailsVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:01:58.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProductSearchVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductSearchVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\ProductSearchVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\ProductSearchVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\ProductSearchVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:59:52.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "HomeProductVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\HomeProductVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\HomeProductVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\HomeProductVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\HomeProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:01:08.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartService.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\CartService.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\CartService.cs",
+              "RelativeToolTip": "Models\\ViewModel\\CartService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:00:06.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:08:10.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:05:53.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\LoginVM.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\LoginVM.cs",
+              "ToolTip": "Z:\\Projects\\WebBE-HK1\\BE2\\Models\\ViewModel\\LoginVM.cs",
+              "RelativeToolTip": "Models\\ViewModel\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:01:30.918Z"
             }
           ]
         }

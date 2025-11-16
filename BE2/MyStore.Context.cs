@@ -13,10 +13,10 @@ namespace BE2
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class MyStoreEntities1 : DbContext
+    public partial class MyStoreEntities : DbContext
     {
-        public MyStoreEntities1()
-            : base("name=MyStoreEntities1")
+        public MyStoreEntities()
+            : base("name=MyStoreEntities")
         {
         }
     

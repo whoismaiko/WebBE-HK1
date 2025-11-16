@@ -27,7 +27,9 @@
     <Property Name="OrderDate" Type="date" Nullable="false" />
     <Property Name="TotalAmount" Type="decimal" Precision="18" Scale="2" Nullable="false" />
     <Property Name="PaymentStatus" Type="nvarchar(max)" />
-    <Property Name="AddressDelivery" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="ShippingAddress" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="DeliveryMethod" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentMethod" Type="nvarchar" MaxLength="50" Nullable="false" />
   </EntityType>
   <EntityType Name="OrderDetail">
     <Key>
